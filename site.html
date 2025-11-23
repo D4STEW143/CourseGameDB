@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameDB</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">GameDB</div>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Searching...">
+                    <select id="genreSelect">
+                        <option value="">All genres</option>
+                    </select>
+                    <select id="platformSelect">
+                        <option value="">All platforms</option>
+                    </select>
+                    <button onclick="searchGames()">Search</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="filters">
+            <button onclick="loadGames('popular')">Popular</button>
+            <button onclick="loadGames('new')">New</button>
+            <button onclick="loadGames('top')">Top rating</button>
+        </div>
+        
+        <div id="gamesContainer" class="games-grid">
+            <div class="loading">Loading...</div>
+        </div>
+        
+        <div id="pagination" class="pagination"></div>
+    </main>
+
+    <div id="gameModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+    <script src = "script.js"></script>
+
+    //TODO:
+    //1. нажатие на логотип загружает стартовые настройки страницы
+    //2. доделать формы кнопок
+    
+
+</body>
+</html>
